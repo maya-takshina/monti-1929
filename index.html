@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Modern restaurant menu concept for MONTI 1929 Dnipro."
+    />
+    <title>MONTI 1929 | Modern Menu</title>
+    <link rel="preconnect" href="https://img.postershop.me" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="MONTI 1929 home">
+        <img
+          src="https://img.postershop.me/17690/44e14aa9-b407-49c1-b5cb-530c185e6016_image.jpeg"
+          alt=""
+        />
+        <span>MONTI 1929</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#menu">Меню</a>
+        <a href="#story">Про нас</a>
+        <a href="#visit">Візит</a>
+      </nav>
+      <a class="phone" href="tel:+380686343344">+38 (068) 634 33 44</a>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-label="MONTI 1929 restaurant introduction">
+        <img
+          class="hero-media"
+          src="https://img.postershop.me/17690/d3e59b91-18f9-4b5d-b927-8a456d0de477_image.jpeg"
+          alt="MONTI 1929 seasonal dishes"
+        />
+        <div class="hero-copy">
+          <p class="eyebrow">Дніпро • сучасна українська кухня</p>
+          <h1>MONTI 1929</h1>
+          <p>
+            Автентичні рецепти, локальні продукти та легкий міський ритм у
+            меню, яке приємно переглядати з телефону або за столиком.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#menu">Дивитись меню</a>
+            <a class="button ghost" href="#visit">Забронювати</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="quick-stats" aria-label="Restaurant highlights">
+        <article>
+          <strong>18+</strong>
+          <span>розділів меню</span>
+        </article>
+        <article>
+          <strong>1929</strong>
+          <span>характер бренду</span>
+        </article>
+        <article>
+          <strong>10:00</strong>
+          <span>сніданки щодня</span>
+        </article>
+      </section>
+
+      <section class="section intro" id="story">
+        <div>
+          <p class="eyebrow">Нова подача</p>
+          <h2>Меню без зайвого шуму: швидко знайти, легко обрати.</h2>
+        </div>
+        <p>
+          Ця версія зберігає основний зміст оригінального сайту, але робить
+          досвід більш ресторанним: більші фото, ясна навігація по категоріях,
+          помітні ціни та компактне замовлення без перевантаження сторінки.
+        </p>
+      </section>
+
+      <section class="section menu-shell" id="menu">
+        <div class="menu-heading">
+          <div>
+            <p class="eyebrow">Меню</p>
+            <h2>Повне меню</h2>
+            <p class="menu-count" id="menuCount"></p>
+          </div>
+          <label class="search" aria-label="Search menu">
+            <span>⌕</span>
+            <input id="searchInput" type="search" placeholder="Пошук страви" />
+          </label>
+        </div>
+
+        <div class="category-bar" id="categoryBar" aria-label="Menu categories"></div>
+        <div class="menu-grid" id="menuGrid"></div>
+      </section>
+
+      <section class="section visit" id="visit">
+        <div class="visit-copy">
+          <p class="eyebrow">Ресторан</p>
+          <h2>Плануйте вечерю, сніданок або келих вина після роботи.</h2>
+          <p>
+            Телефонуйте для бронювання або відкрийте меню за QR на столі. Для
+            демо-версії кнопки додавання збирають локальний кошик без оплати.
+          </p>
+        </div>
+        <aside class="order-panel" aria-live="polite">
+          <div class="order-panel-head">
+            <span>Ваш вибір</span>
+            <button id="clearCart" type="button">Очистити</button>
+          </div>
+          <div class="cart-list" id="cartList">
+            <p class="empty">Додайте улюблені позиції з меню.</p>
+          </div>
+          <div class="cart-total">
+            <span>Разом</span>
+            <strong id="cartTotal">0 грн</strong>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>MONTI 1929</span>
+      <span>Modern menu concept</span>
+    </footer>
+
+    <script src="js/menu-data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
